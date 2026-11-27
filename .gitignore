@@ -1,0 +1,7 @@
+node_modules/
+database/factoryflow.db
+*.log
+.DS_Store
+uploads/*
+!uploads/.gitkeep
+.env

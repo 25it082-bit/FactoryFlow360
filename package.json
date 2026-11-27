@@ -1,0 +1,33 @@
+{
+  "name": "factoryflow-360",
+  "version": "1.0.0",
+  "description": "Smart Order-to-Audit & Production Intelligence System for small-scale food manufacturing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "init-db": "node database/init.js",
+    "seed": "node database/seed.js"
+  },
+  "keywords": [
+    "factory",
+    "inventory",
+    "production",
+    "gst",
+    "manufacturing"
+  ],
+  "author": "FactoryFlow Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "chart.js": "^4.4.1",
+    "decimal.js": "^10.4.3",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "pdfkit": "^0.14.0",
+    "qrcode": "^1.5.3",
+    "sqlite3": "^5.1.7",
+    "uuid": "^9.0.1"
+  }
+}
